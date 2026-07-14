@@ -1,0 +1,12 @@
+# ESP-IDF build output
+build/
+*/build/
+
+# Generated backup configs
+sdkconfig.old
+*/sdkconfig.old
+
+# Local editor and OS metadata
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,33 @@
+menu "Reed switch demo"
+
+config REED_SWITCH_LED_GPIO
+    int "LED GPIO number"
+    default 8
+    help
+        GPIO connected to the LED. Many ESP32-C3/C6 dev boards use GPIO 8 for
+        an onboard LED, but check your board schematic if it does not light.
+
+config REED_SWITCH_LED_ACTIVE_LOW
+    bool "LED is active low"
+    default y
+    help
+        Enable this if writing a low level turns the LED on.
+
+config REED_SWITCH_GPIO
+    int "Reed switch GPIO number"
+    default 0
+    help
+        GPIO connected to the reed switch. GPIO 0 is convenient on some boards
+        where it is labeled A0, but it may also be a boot strapping pin. If the
+        board has trouble booting while the reed switch is connected, disconnect
+        the switch during reset or choose another GPIO.
+
+config REED_SWITCH_ACTIVE_LOW
+    bool "Reed switch closes to ground"
+    default y
+    help
+        Enable this when the reed switch connects the input GPIO to ground when
+        the magnet is close. The firmware enables the internal pull-up in this
+        mode.
+
+endmenu
