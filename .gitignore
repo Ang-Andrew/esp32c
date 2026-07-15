@@ -6,6 +6,11 @@ build/
 sdkconfig.old
 */sdkconfig.old
 
+# ESP-IDF component manager/build output
+*/managed_components/
+fridge_sensor/sdkconfig
+fridge_sensor/sdkconfig.defaults.local
+
 # Local editor and OS metadata
 .DS_Store
 .vscode/

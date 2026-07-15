@@ -1,0 +1,9 @@
+# USB-powered test profile for fast iteration.
+#
+# This keeps the production state machine intact but makes transitions easy to
+# observe on the serial monitor and in Prometheus/Grafana.
+CONFIG_FRIDGE_REED_INTERNAL_PULLUP=y
+CONFIG_FRIDGE_LEFT_OPEN_DELAY_SEC=5
+CONFIG_FRIDGE_BATTERY_HEARTBEAT_SEC=15
+CONFIG_FRIDGE_WIFI_CONNECT_TIMEOUT_MS=30000
+CONFIG_FRIDGE_MQTT_BROKER_URI="mqtt://192.168.1.183:1883"
